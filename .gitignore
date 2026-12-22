@@ -1,0 +1,25 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+
+# Linters & formatters
+.ruff_cache/
+ruff_report.*
+
+# Dynamic lab data / databases
+labs/lab01/data/
+*.csv
+*.json
+*.db
+*.sqlite3
+
+# macOS & IDE files
+.DS_Store
+.vscode/
+.idea/
