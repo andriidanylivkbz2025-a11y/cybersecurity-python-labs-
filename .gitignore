@@ -29,3 +29,6 @@ labs/lab03/data/*.sqlite3
 labs/lab03/data/*.sqlite3-*
 labs/lab03/data/*.db
 labs/lab03/data/*.db-*
+
+# Lab 4 pytest cache
+.pytest_cache/
